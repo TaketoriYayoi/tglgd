@@ -1,0 +1,5 @@
+I2 attribution ablation (3 seeds, full MNIST)
+Uniform + momentum   0.9701+-0.0052
+EMA + momentum       0.9744+-0.0008
+R-L norm + momentum  0.9760+-0.0009
+R-L raw + momentum   0.9787+-0.0006

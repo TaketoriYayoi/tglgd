@@ -1,0 +1,4 @@
+Federated non-IID
+Fed-SGD 0.1426
+Fed-GL 0.1080
+Fed-R-L 0.1751

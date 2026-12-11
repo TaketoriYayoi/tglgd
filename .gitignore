@@ -1,0 +1,16 @@
+data/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+__pycache__/
+*.pyc
+*.whl
+mind_breaking/
+.claude/
+ref/
+descent/
+.vscode/
+.idea/
+paper/

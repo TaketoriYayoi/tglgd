@@ -1,0 +1,4 @@
+D10 ResNet CIFAR-10 5k
+SGD          0.2283+-0.0042
+GL nominal   0.1218+-0.0205
+R-L raw      0.2185+-0.0121

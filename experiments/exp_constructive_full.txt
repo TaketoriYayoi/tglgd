@@ -1,0 +1,3 @@
+FULL MNIST constructive (3 seeds, 10ep, batch256) SM=1.9755
+R-L norm + momentum    0.9760+-0.0009
+R-L raw + momentum     0.9787+-0.0006

@@ -1,0 +1,4 @@
+D2 VGG CIFAR-10 (5k subset)
+SGD          0.2668+-0.0043
+GL nominal   0.1045+-0.0030
+R-L raw      0.3509+-0.0261

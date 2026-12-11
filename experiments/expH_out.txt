@@ -1,0 +1,24 @@
+Running 500 trials each (T_max=5000)...
+  SGD: median=93.0, mean=97.2, censored=0
+  TGLGD ¦Á=0.3, M=5: median=164.0, mean=175.7, censored=0
+  TGLGD ¦Á=0.5, M=5: median=286.0, mean=298.8, censored=0
+  TGLGD ¦Á=0.7, M=5: median=570.0, mean=598.2, censored=0
+  TGLGD ¦Á=0.9, M=5: median=1846.0, mean=2039.9, censored=7
+
+Statistical tests (SGD vs TGLGD):
+ alpha       MW_U       MW_p    KS_stat       KS_p    direction
+   0.3     6576.5     0.0000     0.8540     0.0000    TGLGD>SGD
+   0.5       19.0     0.0000     0.9920     0.0000    TGLGD>SGD
+   0.7        0.0     0.0000     1.0000     0.0000    TGLGD>SGD
+   0.9        0.0     0.0000     1.0000     0.0000    TGLGD>SGD
+
+Saved figH1_escape_distributions.png
+Saved figH2_median_escape.png
+Saved figH3_pvalue_summary.png
+
+=== Summary ===
+SGD median escape: 93.0 steps
+TGLGD ¦Á=0.3: median=164.0 (+76.3% vs SGD), MW p=0.0000, TGLGD>SGD
+TGLGD ¦Á=0.5: median=286.0 (+207.5% vs SGD), MW p=0.0000, TGLGD>SGD
+TGLGD ¦Á=0.7: median=570.0 (+512.9% vs SGD), MW p=0.0000, TGLGD>SGD
+TGLGD ¦Á=0.9: median=1846.0 (+1884.9% vs SGD), MW p=0.0000, TGLGD>SGD

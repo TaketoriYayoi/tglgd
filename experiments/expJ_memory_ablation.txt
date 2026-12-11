@@ -1,0 +1,8 @@
+Exp J memory ablation (torch)  alpha=0.9 M=5 SM=1.9755 seeds=[42, 7, 123]
+Config                      Final acc   Peak acc     Avg grad^2
+  SGD                    0.7637+-0.0438   0.7637     0.76+-0.07
+  TGLGD nominal          0.1112+-0.0186   0.1123     0.36+-0.09
+  TGLGD equal-eff        0.4222+-0.0364   0.5742     2.22+-0.15
+  Uniform (pos,DC=1)     0.7550+-0.0474   0.7550     0.73+-0.07
+  EMA (pos,DC=1)         0.7567+-0.0475   0.7567     0.74+-0.07
+  Adam                   0.9252+-0.0033   0.9295     1.45+-0.11

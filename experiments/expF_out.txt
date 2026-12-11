@@ -1,0 +1,22 @@
+Running SGD baseline...
+  SGD final: 0.3926
+Running TGLGD alpha=0.5, M=5: SM=1.7539, eff_factor=0.2461, eta_eq=0.2032
+  equal-step final: 0.6092
+Running TGLGD alpha=0.5, M=10: SM=1.8238, eff_factor=0.1762, eta_eq=0.2838
+  equal-step final: 0.8112
+Running TGLGD alpha=0.5, M=20: SM=1.8746, eff_factor=0.1254, eta_eq=0.3988
+  equal-step final: 1.0615
+Running TGLGD alpha=0.7, M=5: SM=1.8939, eff_factor=0.1061, eta_eq=0.4714
+  equal-step final: 1.2387
+Running TGLGD alpha=0.7, M=10: SM=1.9340, eff_factor=0.0660, eta_eq=0.7576
+  equal-step final: 1.8288
+Running TGLGD alpha=0.7, M=20: SM=1.9592, eff_factor=0.0408, eta_eq=1.2243
+  equal-step final: 6.2527
+Running TGLGD alpha=0.9, M=5: SM=1.9755, eff_factor=0.0245, eta_eq=2.0436
+  equal-step final: 41.5757
+Running TGLGD alpha=0.9, M=10: SM=1.9868, eff_factor=0.0132, eta_eq=3.7957
+  equal-step final: 74.5864
+Running TGLGD alpha=0.9, M=20: SM=1.9929, eff_factor=0.0071, eta_eq=7.0668
+  equal-step final: 96.5434
+Saved figF1_equal_step.png
+Saved figF2_ratio_comparison.png

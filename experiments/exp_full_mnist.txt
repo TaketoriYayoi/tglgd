@@ -1,0 +1,11 @@
+FULL MNIST 60000, 10 ep, batch 256, 5 seeds  SM=1.9755
+SGD eta=0.01       0.9289+-0.0009
+SGD eta=0.02       0.9463+-0.0015
+GL nominal         0.4240+-0.0602
+GL equal-eff       0.8483+-0.0311
+R-L raw            0.9463+-0.0014
+R-L norm           0.9292+-0.0014
+Uniform            0.9290+-0.0016
+EMA                0.9291+-0.0017
+Momentum b=0.9     0.9755+-0.0008
+Adam               0.9767+-0.0016

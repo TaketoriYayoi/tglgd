@@ -1,0 +1,8 @@
+CIFAR-10 memory ablation  alpha=0.9 M=5 SM=1.9755 seeds=[42, 7, 123]  (MLP 3072-256-128-10, 5000 train)
+Config                      Final acc   Peak acc
+  SGD                    0.2980+-0.0047   0.2980
+  TGLGD nominal          0.1173+-0.0057   0.1175
+  TGLGD equal-eff        0.2392+-0.0096   0.2557
+  Uniform (pos,DC=1)     0.2965+-0.0054   0.2965
+  EMA (pos,DC=1)         0.2970+-0.0057   0.2970
+  Adam                   0.4222+-0.0132   0.4425

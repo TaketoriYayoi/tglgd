@@ -1,0 +1,4 @@
+I4 Adam+GL
+Adam                 0.9769+-0.0016
+Adam + R-L history   0.9749+-0.0005
+Adam + GL history    0.9184+-0.0010
